@@ -1,0 +1,6 @@
+{
+  "name": "NekoStudy — เพื่อนจับเวลาอ่านหนังสือ",
+  "description": "แอปจับเวลาอ่านหนังสือแบบ Pomodoro สุดน่ารัก พร้อมน้องแมวมาสคอต ระบบสะสม XP อัปเลเวล เสียงแจ้งเตือนนุ่มๆ และบันทึกประวัติการอ่านอัตโนมัติในเบราว์เซอร์",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
